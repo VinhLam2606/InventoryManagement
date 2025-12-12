@@ -1,0 +1,16 @@
+D:\.net dev\InventoryManagement\bin\Debug\InventoryManagement.exe.config
+D:\.net dev\InventoryManagement\bin\Debug\InventoryManagement.exe
+D:\.net dev\InventoryManagement\bin\Debug\InventoryManagement.pdb
+D:\.net dev\InventoryManagement\bin\Debug\System.Data.SqlClient.dll
+D:\.net dev\InventoryManagement\bin\Debug\System.Data.SqlClient.xml
+D:\.net dev\InventoryManagement\obj\Debug\InventoryManagement.csproj.AssemblyReference.cache
+D:\.net dev\InventoryManagement\obj\Debug\InventoryManagement.Form1.resources
+D:\.net dev\InventoryManagement\obj\Debug\InventoryManagement.Properties.Resources.resources
+D:\.net dev\InventoryManagement\obj\Debug\InventoryManagement.csproj.GenerateResource.cache
+D:\.net dev\InventoryManagement\obj\Debug\InventoryManagement.csproj.CoreCompileInputs.cache
+D:\.net dev\InventoryManagement\obj\Debug\Inventor.F96114ED.Up2Date
+D:\.net dev\InventoryManagement\obj\Debug\InventoryManagement.exe
+D:\.net dev\InventoryManagement\obj\Debug\InventoryManagement.pdb
+D:\.net dev\InventoryManagement\obj\Debug\InventoryManagement.exe.config
+D:\.net dev\InventoryManagement\obj\Debug\InventoryManagement.inventoryManagement.resources
+D:\.net dev\InventoryManagement\obj\Debug\InventoryManagement.insertProduct.resources
